@@ -169,7 +169,7 @@ if (isset($_GET['logout'])) {
 </head>
 <body>
 
-    <h1>Moto Mega Repuestos</h1>
+    <h1>Moto Mega Repuestos git</h1>
 
     <div class="container">
         <?php if (!$is_logged_in): ?>
